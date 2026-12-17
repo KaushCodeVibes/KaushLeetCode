@@ -5,4 +5,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0180-consecutive-numbers](https://github.com/KaushCodeVibes/KaushLeetCode/tree/master/0180-consecutive-numbers) |
+| [1084-sales-analysis-iii](https://github.com/KaushCodeVibes/KaushLeetCode/tree/master/1084-sales-analysis-iii) |
 <!---LeetCode Topics End-->
