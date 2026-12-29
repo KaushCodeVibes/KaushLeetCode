@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/KaushCodeVibes/KaushLeetCode/tree/master/0136-single-number) |
 | [0152-maximum-product-subarray](https://github.com/KaushCodeVibes/KaushLeetCode/tree/master/0152-maximum-product-subarray) |
 | [0287-find-the-duplicate-number](https://github.com/KaushCodeVibes/KaushLeetCode/tree/master/0287-find-the-duplicate-number) |
+| [0303-range-sum-query-immutable](https://github.com/KaushCodeVibes/KaushLeetCode/tree/master/0303-range-sum-query-immutable) |
 | [0918-maximum-sum-circular-subarray](https://github.com/KaushCodeVibes/KaushLeetCode/tree/master/0918-maximum-sum-circular-subarray) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/KaushCodeVibes/KaushLeetCode/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1480-running-sum-of-1d-array](https://github.com/KaushCodeVibes/KaushLeetCode/tree/master/1480-running-sum-of-1d-array) |
@@ -104,5 +105,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/KaushCodeVibes/KaushLeetCode/tree/master/0303-range-sum-query-immutable) |
 | [1480-running-sum-of-1d-array](https://github.com/KaushCodeVibes/KaushLeetCode/tree/master/1480-running-sum-of-1d-array) |
+## Design
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/KaushCodeVibes/KaushLeetCode/tree/master/0303-range-sum-query-immutable) |
 <!---LeetCode Topics End-->
