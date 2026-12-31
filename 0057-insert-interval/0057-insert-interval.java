@@ -1,42 +1,36 @@
+
 class Solution {
     public int[][] insert(int[][] intervals, int[] newInterval) {
-        
-        
-        //Creating 2D Array
-        int[][] MyIntervals=new int[intervals.length+1][];
-        
-        for(int i=0;i<intervals.length;i++){
-            MyIntervals[i]=intervals[i];
+
+        List<int[]> res = new ArrayList<>();
+
+        int i = 0;
+        int n = intervals.length;
+
+        // Phase 1: Add intervals before newInterval
+        while (i < n && intervals[i][1] < newInterval[0]) {
+            res.add(intervals[i]);
+            i++;
         }
-        MyIntervals[intervals.length]=newInterval;
 
-        Arrays.sort(MyIntervals,(a,b)-> Integer.compare(a[0],b[0]));
+        // Phase 2: Merge overlapping intervals
+        while (i < n && intervals[i][0] <= newInterval[1]) {
 
-        int start1=MyIntervals[0][0];
-        int end1=MyIntervals[0][1];
+            newInterval[0] = Math.min(newInterval[0], intervals[i][0]);
+            newInterval[1] = Math.max(newInterval[1], intervals[i][1]);
 
-        //Making New List for Final Answer
-
-        List<int[]> res= new ArrayList<>();
-
-        for(int i=1;i<MyIntervals.length;i++){
-
-            int start2=MyIntervals[i][0];
-            int end2=MyIntervals[i][1];
-
-            if(end1>=start2){
-                end1=Math.max(end1,end2);
-                continue;
-            }
-            res.add(new int[]{start1,end1});
-
-            start1=start2;
-            end1=end2;
-
+            i++;
         }
-        res.add(new int[]{start1,end1});
-        
+
+        // Add merged interval
+        res.add(newInterval);
+
+        // Phase 3: Add remaining intervals
+        while (i < n) {
+            res.add(intervals[i]);
+            i++;
+        }
+
         return res.toArray(new int[res.size()][]);
-
     }
 }
